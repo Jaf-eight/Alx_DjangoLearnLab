@@ -6,7 +6,7 @@ from .models import Book
 @admin.register(Book)
 class BookAdmin(admin.ModelAdmin):
     # Visible columns in the list page
-    list_display = ('title', 'author', 'published_date')
+    list_display = ('title', 'author', 'published_date', 'publication_year')
     # Right-side filters
     list_filter = ('published_date',)
     # Search box (uses icontains for CharFields by default)
